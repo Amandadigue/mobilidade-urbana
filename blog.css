@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+header {
+  background-color: #0d47a1;
+  color: #eceff1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+header img {
+    height: 80px; 
+    width: auto;
+    margin-bottom: 5px
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+nav ul li {
+  margin: 0 15px;
+  list-style-type: none;
+}
+
+nav ul li a {
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: color 0.3s, background-color 0.3s;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+h2 {
+  margin-top: 50px;
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #003366;
+}
+
+.main-header {
+  background-color: #0d47a1;
+  color: white;
+  padding: 20px 0;
+}
+
+.main-header {
+  margin-bottom: 20px;
+}
+
+.fonte {
+  display: block;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #666;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.container-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+  padding: 0 15px;
+}
+
+.card-noticia {
+  width: 30%;
+  margin: 10px;
+  background-color: white;
+  border: 1px solid #eee;
+  padding: 25px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.texto-noticia {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #333;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.link-materia {
+  color: #0d47a1;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+@media (max-width: 768px) {
+  .card-noticia {
+    width: 45%;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .card-noticia {
+    width: 10%;
+    border-radius: 20px;
+  }
+}
+
+img {
+  width: 300px;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #153454;
+  color: #eceff1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #eceff1;
+}
+
+
+@media (max-width: 768px) {
+  .container-cards {
+      flex-direction: column; 
+      align-items: center;
+      padding: 0 10px;
+  }
+
+  .card-noticia {
+      width: 90%; 
+      margin: 15px 0;
+  }
+
+  .card-noticia img {
+      max-width: 100%; 
+      height: auto;
+  }
+}
